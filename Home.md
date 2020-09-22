@@ -8,7 +8,7 @@
 ２．Migrationファイルを編集（CreateProfHistoriesTableの編集）<br />
 カラム設定：データ型<br />
 `increments('id') 「符号なしINT」を使用した自動増分ID（主キー）`<br />
-`integer('prof_id') INT型`<br />
+`integer('profile_id') INT型`<br />
 `string('edited_at') VARCHAR型`<br />
 `timestamps create_atとupdate_atカラム`<br /><br />
 ３．Migrationを実行<br />
