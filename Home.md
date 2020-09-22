@@ -21,5 +21,5 @@
 ７．ProfileControllerのupdate Actionで、Profile Modelを保存するタイミングで、同時にProfHistory Modelにも更新履歴を追加するように実装する。<br />
 ・update Actionを変更<br />
 ・時刻を取り扱うためにCarbonという日付操作ライブラリを使う<br />
-・Carbonを使って取得した現在時刻を、ProfHistoryモデルのedited_atとして記録する。<br />
+・Carbonを使って取得した現在時刻を、ProfHistoryモデルのedited_atとして記録する。<br /><br />
 ８．記録した更新履歴をプロフィール編集画面で参照できるようにedit.blade.phpを編集する<br />
