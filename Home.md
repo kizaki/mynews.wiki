@@ -5,7 +5,7 @@
 【更新履歴テーブルの作成と関連付け】<br /><br />
 １．Migrationファイルの雛形を作成する<br />
 `php artisan make:migration create_prof_histories_table`<br /><br />
-２．Migrationファイルを編集<br />
+２．Migrationファイルを編集（CreateProfHistoriesTableの編集）<br />
 カラム設定：データ型<br />
 `increments('id') 「符号なしINT」を使用した自動増分ID（主キー）`<br />
 `integer('prof_id') INT型`<br />
